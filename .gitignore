@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.idea/
+pgvector/
+static/case_study_evidence/
+static/project_attachments/
+static/proposals/
